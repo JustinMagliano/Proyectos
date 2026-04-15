@@ -1,0 +1,34 @@
+@DientesLimpios.API_HostAddress = http://localhost:5128/api/citas
+
+GET {{DientesLimpios.API_HostAddress}}/019C9B15-8CA8-73F5-AA2A-EC2BAC9FFCF2
+Accept: application/json
+
+###
+
+GET {{DientesLimpios.API_HostAddress}}
+Accept: application/json
+
+###
+
+POST {{DientesLimpios.API_HostAddress}}
+Content-Type: application/json
+
+{
+    "pacienteId": "019c917c-6205-79ae-9089-2bf2c7a926f2",
+    "dentistaId": "019c95d9-4cd2-7bee-9053-c3f8aeae1f2a",
+    "consultorioId": "019c9fff-76a4-7b92-bfb9-74c6a44a3023",
+    "fechaInicio": "2026-03-14T09:45:00",
+    "fechaFin": "2026-03-14T10:00:00"
+}
+
+###
+
+POST {{DientesLimpios.API_HostAddress}}/019C9B17-B644-72E9-917B-0F55EE849B95/completar
+Accept: application/json
+
+###
+
+POST {{DientesLimpios.API_HostAddress}}/019C9B15-8CA8-73F5-AA2A-EC2BAC9FFCF2/cancelar
+Accept: application/json
+
+###

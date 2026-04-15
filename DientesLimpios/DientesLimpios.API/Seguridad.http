@@ -1,0 +1,21 @@
+@DientesLimpios.API_HostAddress = https://localhost:7244
+
+POST {{DientesLimpios.API_HostAddress}}/register
+Content-type: application/json
+
+{
+    "email": "jus@ejemplo.com",
+    "password": "JusAlex18."
+}
+
+###
+
+POST {{DientesLimpios.API_HostAddress}}/login
+Content-type: application/json
+
+{
+    "email": "jus@ejemplo.com",
+    "password": "JusAlex18."
+}
+
+###

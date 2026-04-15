@@ -1,0 +1,36 @@
+@DientesLimpios.API_HostAddress = http://localhost:5128/api/dentistas
+
+GET {{DientesLimpios.API_HostAddress}}/019c95d9-0044-708f-aa81-4fd3ac1417bb
+Accept: application/json
+
+###
+
+GET {{DientesLimpios.API_HostAddress}}
+Accept: application/json
+
+###
+
+POST {{DientesLimpios.API_HostAddress}}
+Content-Type: application/json
+
+{
+    "name": "Dentista Loco Delete",
+    "email": "LocoBorrar@ejemplo.com"
+}
+
+###
+
+PUT {{DientesLimpios.API_HostAddress}}/019c95d9-0044-708f-aa81-4fd3ac1417bb
+Content-Type: application/json
+
+{
+    "name": "Dentista Loco Actualizado",
+    "email": "actualizado@gmail.com"
+}
+
+###
+
+DELETE {{DientesLimpios.API_HostAddress}}/019c95db-dd91-7606-bc54-1e685b432a85
+Accept: application/json
+
+###
